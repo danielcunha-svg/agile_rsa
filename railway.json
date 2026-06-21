@@ -1,0 +1,33 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "nixpacks",
+    "buildCommand": "npm install"
+  },
+  "deploy": {
+    "startCommand": "npm start",
+    "restartPolicyType": "always",
+    "restartPolicyMaxRetries": 5
+  },
+  "env": {
+    "BUFFER_API_KEY": {
+      "description": "API Key do Buffer (veja sua conta Buffer → Settings → Apps)",
+      "value": ""
+    },
+    "INSTAGRAM_PROFILE_ID": {
+      "description": "Profile ID do Instagram no Buffer",
+      "value": "6a35f87138b5579345b55c0b"
+    },
+    "LINKEDIN_PROFILE_ID": {
+      "description": "Profile ID do LinkedIn no Buffer",
+      "value": ""
+    },
+    "ANTHROPIC_API_KEY": {
+      "description": "Chave API do Claude (veja https://console.anthropic.com)",
+      "value": ""
+    },
+    "NODE_ENV": {
+      "value": "production"
+    }
+  }
+}
